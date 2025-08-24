@@ -1,0 +1,150 @@
+.services{
+    background-image: url(../images/We\ Make\,Background.png);
+    width: 100%;
+    /* padding: 100px  0px 0px 0px; */
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* height: 50vh; */
+
+}
+.service1{
+width: 100%;
+background-color: rgb(61, 59, 59);
+opacity: .8;
+
+/* height: 50vh; */
+
+}
+.content{
+    position: relative;
+}
+.title h2{
+color: white;
+font-size: 75px;
+width: 1130px;
+margin: 30px auto;
+text-align: center;
+text-transform: capitalize;
+}
+.box{
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+
+}
+p{
+    margin-bottom: 27px;  
+    text-align: justify;
+}
+
+.card{
+    height: 440px;
+    width: 335px;
+    padding: 20px 35px;
+    background: #191919;
+    border-radius: 20px;
+    margin: 15px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+.card:hover{
+    transition: ease-in-out;
+    transform: scale(1);
+    border-bottom: 3px solid #f9004d;
+}
+
+.card i{
+    color: #f9004d;
+    font-size: 50px;
+    display: block;
+    text-align: center;
+    margin: 25px 0px;
+
+}
+
+h5{
+    color: white;
+    font-size: 23px;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+.pra {
+    color: #fcfc;
+    font-size: 16px;
+    line-height: 27px;
+    margin-bottom: 25px;
+}
+.card .button{
+    background-color: #f9004d;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 22px;
+    border-radius: 30px;
+    transition: .4s;
+
+}
+.card .button:hover{
+    background-color: transparent;
+    cursor: pointer;
+    border: 2px solid #f9004d;
+}
+*{
+    margin: 0;
+    padding: 0;
+}nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 45px ;
+    padding-left: 8%;
+    padding-right: 8%;
+    margin-top: 0%
+}
+.part{
+    margin-top: 8%;
+}
+.logo{
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+span{
+    color: #f9004d;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 25px;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+nav ul li a:hover{
+    transition: .4s;
+    color: #f9004d;
+}
+.btn{
+    background-color: #f9004d;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: tranform .4s;
+}
+.btn:hover{
+    transform: scale(1.2);
+}

@@ -1,0 +1,112 @@
+.r444{
+    height: 15px;
+    width: 410px;
+    /* background-color: #f9004d; */
+    background-image: linear-gradient(to right,#f9004d,gray);
+    border-radius: 20px;
+    border-color: #f9004d;
+    margin-top: 7%;
+   
+
+}
+.r44{
+    color: white;
+    font-size: 20px;
+    
+font-weight: lighter;  
+margin-top: 20px;
+text-transform: capitalize;
+
+}
+.title h2{
+    color: white;
+    font-size: 75px;
+    width: 1130px;
+    margin: 7% auto;
+    text-align: center;
+    text-transform: capitalize;
+
+    }
+    p{
+        color: #f9004d;
+        text-align: center;
+        margin-top: -5%;
+        font-size: 25px;
+        letter-spacing: 1px;
+        text-transform: capitalize;
+
+    }
+.mon0{
+    background-color: #101010;
+    width: 100%;
+    height: 150vh;
+    position: absolute;
+    opacity: .8;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 45px ;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+.logo{
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+span{
+    color: #f9004d;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 25px;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+nav ul li a:hover{
+    transition: .4s;
+    color: #f9004d;
+}
+.btn{
+    background-color: #f9004d;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: tranform .4s;
+}
+.btn:hover{
+    transform: scale(1.2);
+}
+.mon1{
+    background-image: url(../images/We\ Make\,Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    width: 100%;
+    height: 150vh;
+}
+.grand{
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    margin-top: 8%;
+    margin-left: 10%;
+    
+}
